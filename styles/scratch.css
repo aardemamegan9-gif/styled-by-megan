@@ -1,0 +1,124 @@
+
+/* Google Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital@0;1&family=Caveat&display=swap');
+
+
+/* General Page Styling */
+
+body {
+    background-color: #f7f2e9;
+    font-family: Arial, sans-serif;
+    color: #24201e;
+    margin: 0;
+    line-height: 1.6;
+}
+
+
+/* Headings */
+
+h1 {
+    font-family: 'Bodoni Moda', Georgia, serif;
+    font-size: 85px;
+    font-style: italic;
+    font-weight: normal;
+    color: #842339;
+    margin: 0;
+}
+
+h2 {
+    font-family: 'Bodoni Moda', Georgia, serif;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: normal;
+    color: #842339;
+}
+
+
+/* Header */
+
+.header {
+    text-align: center;
+    padding: 25px;
+    border-bottom: 1px solid #d5c4b0;
+}
+
+.header p {
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+
+/* Links */
+
+a {
+    color: #842339;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Introduction */
+
+.intro {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.fashion-image {
+    width: 500px;
+    max-width: 100%;
+}
+
+.handwritten {
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+    color: #842339;
+}
+
+
+/* Content Sections */
+
+.content {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: #ebcbd3;
+}
+
+.content iframe {
+    max-width: 100%;
+    border: none;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+/* Game Section */
+
+.game-section {
+    text-align: center;
+    padding: 30px;
+}
+
+.button {
+    background-color: #842339;
+    color: white;
+    padding: 12px 25px;
+    display: inline-block;
+}
+
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #d5c4b0;
+    font-size: 13px;
+}

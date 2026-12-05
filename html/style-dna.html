@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>What's Your Style DNA?</title>
+
+    <style>
+
+        /* Google Fonts */
+
+        @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital@0;1&family=Caveat&display=swap');
+
+        /* Page Styling */
+
+        body {
+            background-color: #f7f2e9;
+            color: #24201e;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 70px;
+            font-style: italic;
+            font-weight: normal;
+            color: #842339;
+            margin: 20px 0;
+        }
+
+        h2 {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 30px;
+            font-weight: normal;
+            color: #842339;
+        }
+
+        a {
+            color: #842339;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .header {
+            padding: 20px;
+            border-bottom: 1px solid #d5c4b0;
+        }
+
+        .header p {
+            letter-spacing: 4px;
+            font-size: 12px;
+        }
+
+        .game-image {
+            width: 350px;
+            max-width: 90%;
+        }
+
+        .handwritten {
+            font-family: 'Caveat', cursive;
+            font-size: 28px;
+            color: #842339;
+        }
+
+        /* Quiz Styling */
+
+        .quiz {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: #ebcbd3;
+            text-align: left;
+        }
+
+        .question {
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            padding: 5px;
+            cursor: pointer;
+        }
+
+        label:hover {
+            background-color: #f7f2e9;
+        }
+
+        input {
+            accent-color: #842339;
+        }
+
+        /* Buttons */
+
+        button {
+            background-color: #842339;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            font-size: 14px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        button:hover {
+            background-color: #24201e;
+        }
+
+        /* Quiz Result */
+
+        #result {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: #ebcbd3;
+            display: none;
+        }
+
+        .footer {
+            padding: 30px;
+            border-top: 1px solid #d5c4b0;
+            margin-top: 40px;
+            font-size: 13px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Website Header -->
+
+    <div class="header">
+
+        <h1>Styled</h1>
+        <p>BY MEGAN AARDEMA</p>
+
+        <a href="../index.html">Home</a> |
+        <a href="about.html">About Me</a> |
+        <a href="resume.html">Résumé</a> |
+        <a href="style-guide.html">The Style Edit</a>
+
+    </div>
+
+    <!-- Game Introduction -->
+
+    <h1>What's Your Style DNA?</h1>
+
+    <p>Discover your signature style in five questions.</p>
+
+    <img src="../images/game.png"
+         alt="Fashion inspiration featuring pink outfits"
+         class="game-image">
+
+    <p class="handwritten">
+        A little less following trends,
+        a little more finding yourself.
+    </p>
+
+    <!-- Quiz Questions -->
+
+    <form class="quiz" id="styleQuiz">
+
+        <div class="question">
+
+            <h2>01. Your ideal everyday outfit?</h2>
+
+            <label>
+                <input type="radio" name="q1" value="classic" required>
+                Jeans, a white shirt and loafers
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="minimalist">
+                Black trousers and a simple top
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="model">
+                Oversized blazer, jeans and sunglasses
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="romantic">
+                A pretty dress and ballet flats
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="trendsetter">
+                Something colorful and unexpected
+            </label>
+
+        </div>
+
+        <div class="question">
+
+            <h2>02. Pick a color palette.</h2>
+
+            <label>
+                <input type="radio" name="q2" value="classic" required>
+                Navy, cream and camel
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="minimalist">
+                Black, white and gray
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="model">
+                Denim blue, black and beige
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="romantic">
+                Soft pink, cream and red
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="trendsetter">
+                Bold colors and fun patterns
+            </label>
+
+        </div>
+
+        <div class="question">
+
+            <h2>03. Your favorite accessory?</h2>
+
+            <label>
+                <input type="radio" name="q3" value="classic" required>
+                A timeless leather handbag
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="minimalist">
+                Simple gold jewelry
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="model">
+                Vintage sunglasses
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="romantic">
+                A silk ribbon or pretty scarf
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="trendsetter">
+                A statement handbag
+            </label>
+
+        </div>
+
+        <div class="question">
+
+            <h2>04. Choose your favorite shoes.</h2>
+
+            <label>
+                <input type="radio" name="q4" value="classic" required>
+                Loafers
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="minimalist">
+                Simple leather flats
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="model">
+                Vintage sneakers
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="romantic">
+                Ballet flats
+            </label>
+
+            <label>
+                <input type="radio" name="q4" value="trendsetter">
+                Statement heels
+            </label>
+
+        </div>
+
+        <div class="question">
+
+            <h2>05. How would you describe your style?</h2>
+
+            <label>
+                <input type="radio" name="q5" value="classic" required>
+                Timeless and sophisticated
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="minimalist">
+                Simple and intentional
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="model">
+                Relaxed and effortlessly cool
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="romantic">
+                Feminine and elegant
+            </label>
+
+            <label>
+                <input type="radio" name="q5" value="trendsetter">
+                Creative and expressive
+            </label>
+
+        </div>
+
+        <button type="submit">Discover My Style</button>
+
+    </form>
+
+    <!-- Results -->
+
+    <div id="result">
+
+        <p>YOUR STYLE DNA IS...</p>
+
+        <h2 id="resultTitle"></h2>
+
+        <p id="resultDescription"></p>
+
+        <p id="outfit"></p>
+
+        <p class="handwritten">Make it your own!</p>
+
+        <button onclick="resetQuiz()">Take Again</button>
+
+    </div>
+
+    <!-- Footer -->
+
+    <div class="footer">
+
+        <a href="../index.html">Return Home</a> |
+        <a href="style-guide.html">The Style Edit</a>
+
+        <p>Styled by Megan Aardema | 2026</p>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script>
+
+        // Run the quiz when the submit button is clicked
+
+        document.getElementById("styleQuiz").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            // Start each style score at zero
+
+            let scores = {
+                classic: 0,
+                minimalist: 0,
+                model: 0,
+                romantic: 0,
+                trendsetter: 0
+            };
+
+            // Count the selected answers
+
+            let answers = document.querySelectorAll(
+                'input[type="radio"]:checked'
+            );
+
+            for (let answer of answers) {
+                scores[answer.value]++;
+            }
+
+            // Find the style with the highest score
+
+            let winner = answers[4].value;
+
+            for (let style in scores) {
+
+                if (scores[style] > scores[winner]) {
+                    winner = style;
+                }
+
+            }
+
+            // Display a result based on the winning style
+
+            let title;
+            let description;
+            let outfit;
+
+            if (winner === "classic") {
+
+                title = "The Classic";
+
+                description =
+                    "You appreciate timeless pieces and polished outfits that never go out of style.";
+
+                outfit =
+                    "Your outfit formula: Straight-leg jeans, a white button-down, loafers and a leather handbag.";
+
+            } else if (winner === "minimalist") {
+
+                title = "The Minimalist";
+
+                description =
+                    "You believe less is more. Clean lines, neutral colors and elevated basics are your signature.";
+
+                outfit =
+                    "Your outfit formula: Black trousers, a fitted white top and simple gold jewelry.";
+
+            } else if (winner === "model") {
+
+                title = "The Off-Duty Model";
+
+                description =
+                    "Your style is relaxed, cool and effortlessly put together.";
+
+                outfit =
+                    "Your outfit formula: Vintage denim, an oversized blazer, sneakers and sunglasses.";
+
+            } else if (winner === "romantic") {
+
+                title = "The Romantic";
+
+                description =
+                    "You love feminine details, soft colors and elegant silhouettes.";
+
+                outfit =
+                    "Your outfit formula: A silk skirt, pink cardigan, ballet flats and delicate jewelry.";
+
+            } else {
+
+                title = "The Trendsetter";
+
+                description =
+                    "Fashion is your creative outlet. You love experimenting and making a statement.";
+
+                outfit =
+                    "Your outfit formula: A statement jacket, classic denim and unexpected accessories.";
+
+            }
+
+            // Show the final result
+
+            document.getElementById("resultTitle").textContent = title;
+
+            document.getElementById("resultDescription").textContent =
+                description;
+
+            document.getElementById("outfit").textContent = outfit;
+
+            document.getElementById("styleQuiz").style.display = "none";
+
+            document.getElementById("result").style.display = "block";
+
+            document.getElementById("result").scrollIntoView();
+
+        });
+
+        // Reset the game so the user can play again
+
+        function resetQuiz() {
+
+            document.getElementById("styleQuiz").reset();
+
+            document.getElementById("styleQuiz").style.display = "block";
+
+            document.getElementById("result").style.display = "none";
+
+            document.getElementById("styleQuiz").scrollIntoView();
+
+        }
+
+    </script>
+
+</body>
+</html>
